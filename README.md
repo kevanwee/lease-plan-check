@@ -4,6 +4,8 @@
 
 **Reconcile lease claims against supplied, calibrated premises geometry.** A standalone CLI and offline evidence-review workspace for property lawyers, survey-support teams and facilities reviewers.
 
+Part of [somnoire](https://github.com/kevanwee/somnoire), a stack of skills for legal professionals.
+
 ![Local review workspace](docs/images/review.png)
 
 ## A complete sample matter
