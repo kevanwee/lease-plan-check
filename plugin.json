@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lease-plan-check",
+  "description": "Reconcile lease claims with calibrated premises geometry.",
+  "author": {
+    "name": "Kevan Wee"
+  },
+  "repository": "https://github.com/kevanwee/lease-plan-check",
+  "license": "MIT"
+}
